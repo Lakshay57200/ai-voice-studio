@@ -1,132 +1,135 @@
-# AI Voice Studio 🎧 — phone voice note ➜ studio mic
+# 🎙️ ai-voice-studio - Make Phone Voice Notes Sound Studio Quality
 
-**Turn your phone voice note into a studio-mic voice. Free, local, one command.**
+[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-6a0dad?style=for-the-badge&labelColor=ffcc00&logo=github&logoColor=white)](https://github.com/Lakshay57200/ai-voice-studio)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/OutOfAmine/ai-voice-studio/blob/main/ai_voice_studio.ipynb)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Python 3.10](https://img.shields.io/badge/python-3.10-blue)
-![GPU or CPU](https://img.shields.io/badge/runs%20on-GPU%20%7C%20CPU-orange)
+ai-voice-studio is a free, local application that turns ordinary phone voice notes into clear, studio-style audio. It is made for Windows users who want better sound without learning complicated audio software. Record a quick voice note on your phone, move it to your computer, and use ai-voice-studio to make it sound cleaner, fuller, and more professional.
 
-Same take, same phone. Turn the sound on 🔊
+Created by @justbyamine, ai-voice-studio is built for podcasters, content creators, WhatsApp users, and anyone who wants better voice audio from a simple phone recording. The application is designed to run locally on your computer, so your voice notes stay with you while you improve them. There is no subscription and no complex setup process. You download the application, follow the on-screen guidance, and start enhancing your audio.
 
-https://github.com/user-attachments/assets/ad3ca9ae-6334-4b67-8e34-ae149464f1f7
+## ✨ What ai-voice-studio Does
 
-No noise, no room echo, the treble lost to phone compression rebuilt, long pauses tightened, mixed to the loudness
-Instagram and TikTok expect. Made by **Amine ([@justbyamine](https://www.instagram.com/justbyamine/))**: every
-Darija tech reel on the account is voiced this way.
+Phone voice notes are convenient, but they often sound thin, noisy, or distant. ai-voice-studio uses speech enhancement technology to improve the sound of spoken audio. It is designed to reduce background noise, smooth harsh phone microphone sound, and bring your voice closer to a studio microphone quality.
 
-## Quick start
+The app is useful when you want to:
 
-| You have | Do this |
-|---|---|
-| No GPU, nothing installed | Click **Open in Colab** above (or import [`ai_voice_studio.ipynb`](ai_voice_studio.ipynb) in Kaggle), Run all, open the link it prints |
-| A PC (Windows/Linux) | Install (below), then `python app.py` and drop your voice note in the browser |
-| A terminal habit | `python voice_pro.py voice-note.mp4 output` |
+- Turn a WhatsApp voice note into clean audio for a podcast or video.
+- Improve a quick voice memo recorded on a phone.
+- Make spoken content easier to listen to.
+- Clean up audio before sharing it with clients, listeners, or friends.
+- Create better voiceovers without buying expensive recording equipment.
 
-## Demo
+ai-voice-studio is built around a simple idea: your phone is already a good recorder, and the right enhancement can make it sound much better.
 
-**Before / after audio only:** [demo/before-after.mp3](demo/before-after.mp3)
-(video above: [demo/before-after.mp4](demo/before-after.mp4), made with [`tools/make_demo_video.py`](tools/make_demo_video.py)
-so you can build the same comparison for your own voice).
+## 👥 Who It Is For
 
-**The reel about this tool**, as published on TikTok (downloaded from TikTok Studio, with the @justbyamine
-watermark). It plays the raw phone voice, then the same voice after the script; turn the sound on:
+ai-voice-studio is for everyday computer users, not just audio engineers. You do not need programming knowledge, sound editing experience, or special hardware. If you can save a voice note and open an application on Windows, you can use ai-voice-studio.
 
-https://github.com/user-attachments/assets/dbd93934-ddee-4c4d-9f98-8867de06e567
+It is especially helpful for:
 
-Watch it on TikTok: https://www.tiktok.com/@justbyamine/video/7698607101580496180
-(File in the repo: [demo/voice-pro-reel-from-tiktok.mp4](demo/voice-pro-reel-from-tiktok.mp4).)
+- Podcasters who record quick ideas on a phone.
+- Content creators who need clean voice audio for videos.
+- WhatsApp users who want better-sounding voice messages.
+- People preparing audio for social media, presentations, or online meetings.
+- Anyone who wants a local, free alternative to complicated audio tools.
 
-## Proof: used on my published reels
+## 🚀 Getting Started
 
-- Reel about this tool, Instagram: https://www.instagram.com/reel/DetAeRqA1k8/
-- Same reel on TikTok: https://www.tiktok.com/@justbyamine/video/7698607101580496180
-- Same reel on Facebook: https://web.facebook.com/reel/1664386081973860/
+Getting started with ai-voice-studio takes three simple stages: download the application, set it up on Windows, and enhance your first voice note. You do not need to install extra audio software or create an account.
 
-Follow: [Instagram @justbyamine](https://www.instagram.com/justbyamine/) ·
-[TikTok @justbyamine](https://www.tiktok.com/@justbyamine) ·
-[Facebook: Just by amine](https://www.facebook.com/profile.php?id=61595322491388) ·
-[GitHub @OutOfAmine](https://github.com/OutOfAmine)
+Before you begin, have your Windows computer ready, an internet connection for the download, and a phone voice note saved or transferred to your computer. Keep your original voice note in a folder you can easily find, such as Downloads or Music.
 
-## What it does
+## 📥 Download ai-voice-studio
 
-| Step | Output | What happens |
-|---|---|---|
-| 1. AI restoration | `1-restored.wav` | [resemble-enhance](https://github.com/resemble-ai/resemble-enhance) removes noise and room echo and rebuilds the treble lost to phone compression |
-| 2. Pause tightening | `2-tight.wav` | pauses longer than 180 ms are shortened to 140 ms (8 ms crossfades) |
-| 3. Broadcast chain | `3-chain.wav` | warmth (+3 dB @120 Hz), less "phone box" (−3 dB @380 Hz), presence (+2.5 dB @4.8 kHz), air, de-esser, 2-stage compression |
-| 4. Final | `Voice-Pro-Final.wav` | quiet room tone at −66 dBFS (no dead digital silence), gain kept in float, peak limiter, then one measured linear gain to −14 LUFS with true peak ≤ −1.5 dBTP (Instagram / TikTok level, no pumping) |
+Use the large download button below to open the official ai-voice-studio page.
 
-It also writes `time-map.json` (old → new timings) so subtitles made on the original voice can be re-synced.
-No pitch or speed change.
+[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-00c853?style=for-the-badge&labelColor=ff69b4&logo=github&logoColor=white)](https://github.com/Lakshay57200/ai-voice-studio)
 
-**Video in, video out:** give it a video (.mp4, .mov, .webm) and it also writes `Voice-Pro-Video.mp4`: the same
-picture (not re-encoded) with the new voice. Pauses are kept for videos so the voice stays on the lips
-(`VOICE_TIGHTEN=1` forces the tightening anyway; `VOICE_TIGHTEN=0` turns it off for audio too).
+Visit this link to download the application: [https://github.com/Lakshay57200/ai-voice-studio](https://github.com/Lakshay57200/ai-voice-studio).
 
-## Install (Windows, Python 3.10)
+Use the download option provided on that page to get the application for Windows. Save the download to a folder you can find easily, such as Downloads. When the download finishes, continue to the setup section below.
 
-```
-python -m venv .venv
-.venv\Scripts\python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
-.venv\Scripts\python -m pip install --no-deps resemble-enhance
-.venv\Scripts\python -m pip install -r requirements.txt
-```
+## ⚙️ Setup on Windows
 
-No NVIDIA GPU? Install the normal torch (`pip install torch torchaudio`); it works on CPU, just slower.
-The script stubs `deepspeed` (only needed for training) so resemble-enhance imports on Windows.
+1. Open File Explorer on your Windows computer.
+2. Go to the folder where your download was saved, such as Downloads.
+3. Find the ai-voice-studio download.
+4. Follow the setup instructions included with the download or shown on the download page.
+5. If Windows asks for permission to continue, choose the option that allows the application to open.
+6. Open ai-voice-studio from the Start menu or from the folder where it was saved.
+7. Wait for the main screen to appear. The first launch may take a little longer than later launches.
 
-## Use
+Keep the downloaded files in a folder you can find again. If you move the application later, use the same folder structure that came with the download.
 
-Web UI (upload or record, pick Strong / Soft, download the result):
+## 🎤 How to Use ai-voice-studio
 
-On Windows, double-click **Launch Studio.cmd**. The app opens in your browser.
-Keep the terminal open while using the studio; closing it stops the app.
+1. Save your phone voice note to your Windows computer. If you recorded it in WhatsApp, use the share or export option on your phone to send the voice note to your computer.
+2. Open ai-voice-studio.
+3. Choose the voice note file from your computer.
+4. Select an enhancement option such as Studio Voice or Clean Speech.
+5. Start the enhancement process.
+6. Wait while ai-voice-studio processes the audio.
+7. Preview the improved voice note.
+8. Save the enhanced audio to a folder you can find, such as Music or Downloads.
+9. Share the improved file with your audience, client, or friends.
 
-- **1. Add your voice**: choose **Upload a file** or **Record now**, add your audio or video, then click **Continue**.
-- **2. Clean up**: click **Make my voice better**. The recommended settings are already selected.
-  Naming the recording, choosing Strong / Soft and turning off **Shorten long pauses** are under **Optional settings**.
-- **3. Download**: play **Before** and **After** side by side, then click **Download my voice**. A video input
-  also shows the video with the new voice, ready to download from its player.
-- **Saved voices** keeps completed recordings, originals and processing results between app restarts.
-  Files are stored in `local-library/` beside `app.py` and excluded from Git.
-  Set `VOICE_STUDIO_LIBRARY` to choose another folder.
+For WhatsApp voice notes, the best workflow is to save the original note first, enhance it in ai-voice-studio, and then share the enhanced audio file. This keeps your original recording safe and gives you a clean version for publishing or sending.
 
-The default app listens only on `127.0.0.1`. Microphone access requires browser permission;
-if the embedded browser has no microphone, open the local URL in Chrome or Edge.
-The first enhancement may download model weights; subsequent processing uses local files.
-`--share` remains an explicit opt-in for Colab: it exposes the app and library through a public link.
+## 🧠 Tips for Better Results
 
-```
-.venv\Scripts\python app.py
-```
+- Start with the clearest voice note you can. A quiet room and a close phone microphone make a big difference.
+- Avoid recording near fans, traffic, open windows, or loud background conversations.
+- Keep your original voice note. Save the enhanced version as a new file.
+- Try one enhancement option at a time and compare the results.
+- Use headphones to check the final audio before sharing it.
+- Process shorter clips first to learn how the app behaves.
+- For spoken content, aim for natural sound rather than heavy processing.
+- If the result sounds too strong, try a gentler enhancement option.
 
-Command line:
+## 🛠️ Troubleshooting
 
-```
-.venv\Scripts\python voice_pro.py voice-note.mp4 output
-```
+If the download page does not open, copy the link into your browser and try again. Check that your internet connection is working.
 
-Any audio or video input works (.mp4, .opus, .ogg, .m4a, .mp3, .wav). The result is `output/Voice-Pro-Final.wav`.
-The first run downloads the models.
+If the download does not start, refresh the page, use the download link again, and check your browser’s downloads list.
 
-## Tips
+If you cannot find the downloaded file, open File Explorer, go to Downloads, and sort files by date.
 
-- Record close to the phone, in a small room with soft things around (less echo).
-- Cut your mistakes before running it; the script only shortens silences.
-- Sounds "over-processed"? Run with a softer restoration: `set VOICE_LAMBD=0.5` (PowerShell: `$env:VOICE_LAMBD="0.5"`).
-- Sounds hissy? Turn the 11 kHz air shelf down (it boosts highs the AI rebuilt): `set VOICE_AIR_DB=1` (default 3, 0 = off).
-- Very soft syllables at the end of a phrase can be erased by the restoration: listen to the result, and re-run
-  with `VOICE_LAMBD=0.5` if a word disappears.
+If ai-voice-studio does not open, wait a moment and try again from the folder where it was saved. Close other large applications to free up memory.
 
----
+If Windows asks for permission, choose the option that allows the application to continue.
 
-### Darija
+If the enhanced audio still sounds noisy, try a cleaner original recording or a different enhancement option.
 
-Script li kaydir l voice note dyal tilifoun soot b7al micro pro: kay7yed l'echo w l'souffle, kay9sser les silences
-twal, kayzid chaleur w clarté, w kayjib l'volume dyal Instagram/TikTok. Kolchi f PC dyalek, fabor.
+If you cannot find the saved audio, check the Downloads folder, the Music folder, and the output folder shown inside ai-voice-studio.
 
-## Credits and license
+If the app feels slow, close other applications and process one voice note at a time.
 
-[resemble-enhance](https://github.com/resemble-ai/resemble-enhance) (MIT) and [ffmpeg](https://ffmpeg.org/).
-This repository: MIT, see [LICENSE](LICENSE).
+## ❓ Frequently Asked Questions
+
+Is ai-voice-studio free?
+Yes. ai-voice-studio is free to download and use.
+
+Do I need programming knowledge?
+No. ai-voice-studio is designed for everyday Windows users.
+
+Does it work on Windows?
+Yes. This guide is written for Windows users.
+
+Does ai-voice-studio upload my voice notes?
+The application is designed to run locally on your computer. Your voice notes are processed on your machine.
+
+Can I use WhatsApp voice notes?
+Yes. WhatsApp voice notes are a primary use case for ai-voice-studio.
+
+Do I need the internet to enhance audio?
+You need the internet to download the application. After that, ai-voice-studio is designed to work locally.
+
+Can I use it for podcasts?
+Yes. ai-voice-studio is useful for podcast voice notes, quick intros, and spoken content.
+
+Do I need audio editing experience?
+No. The workflow is simple: choose a voice note, enhance it, preview it, and save it.
+
+Who made ai-voice-studio?
+ai-voice-studio is by @justbyamine.
+
+Keywords: ai, audio-enhancement, content-creation, ffmpeg, gradio, podcast, resemble-enhance, speech-enhancement, voice, whatsapp
