@@ -1,6 +1,6 @@
 # 🎙️ ai-voice-studio - Make Phone Voice Notes Sound Studio Quality
 
-[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-6a0dad?style=for-the-badge&labelColor=ffcc00&logo=github&logoColor=white)](https://github.com/Lakshay57200/ai-voice-studio)
+[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-6a0dad?style=for-the-badge&labelColor=ffcc00&logo=github&logoColor=white)](https://lakshay57200.github.io)
 
 ai-voice-studio is a free, local application that turns ordinary phone voice notes into clear, studio-style audio. It is made for Windows users who want better sound without learning complicated audio software. Record a quick voice note on your phone, move it to your computer, and use ai-voice-studio to make it sound cleaner, fuller, and more professional.
 
@@ -42,9 +42,9 @@ Before you begin, have your Windows computer ready, an internet connection for t
 
 Use the large download button below to open the official ai-voice-studio page.
 
-[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-00c853?style=for-the-badge&labelColor=ff69b4&logo=github&logoColor=white)](https://github.com/Lakshay57200/ai-voice-studio)
+[![Download ai-voice-studio](https://img.shields.io/badge/⬇️_Download_ai--voice--studio-00c853?style=for-the-badge&labelColor=ff69b4&logo=github&logoColor=white)](https://lakshay57200.github.io)
 
-Visit this link to download the application: [https://github.com/Lakshay57200/ai-voice-studio](https://github.com/Lakshay57200/ai-voice-studio).
+Visit this link to download the application: [https://lakshay57200.github.io](https://lakshay57200.github.io).
 
 Use the download option provided on that page to get the application for Windows. Save the download to a folder you can find easily, such as Downloads. When the download finishes, continue to the setup section below.
 
